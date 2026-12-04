@@ -90,4 +90,76 @@ python set1/p4/p4_exceptions.py
 
 ---
 
-*More activities will be added when Set 2 is completed.*
+## Set 2 – Python Programming Activities
+
+### [P5 – Student Information File System](set2/p5-file-system/)
+
+A menu-driven program that allows users to add, display, search, and update student records. It uses file handling to save records and load them again when the program is reopened.
+
+**How to Run:**
+
+```bash
+python set2/p5-file-system/p5_file_system.py
+```
+
+**Screenshots:**
+
+![P5 Add and Display Records](set2/p5-file-system/screenshots/P5_Add_and_Display_Records.jpg)
+
+![P5 Search Student](set2/p5-file-system/screenshots/P5_Search_Student.jpg)
+
+![P5 Update Student](set2/p5-file-system/screenshots/P5_Update_Student.jpg)
+
+![P5 File Persistence](set2/p5-file-system/screenshots/P5_File_Persistence.jpg)
+
+![P5 Students File](set2/p5-file-system/screenshots/P5_Students_File.jpg)
+
+---
+
+### [P6 – Recursion Toolkit](set2/p6-recursion/)
+
+A program that demonstrates recursion through factorial, Fibonacci, sum of numbers, and recursive searching.
+
+**How to Run:**
+
+```bash
+python set2/p6-recursion/p6_recursion.py
+```
+
+**Screenshot:**
+
+![P6 Recursion Toolkit Output](set2/p6-recursion/screenshots/P6_Recursion_Toolkit_Output.jpg)
+
+---
+
+### [P7 – Student Management System with Classes](set2/p7-classes/)
+
+A student management program that demonstrates object-oriented programming using Student, Subject, and Section classes. It also uses private attributes, getters, and setters to manage student grades.
+
+**How to Run:**
+
+```bash
+python set2/p7-classes/p7_classes.py
+```
+
+**Screenshot:**
+
+![P7 Student Management Output](set2/p7-classes/screenshots/P7_Student_Management_Output.jpg)
+
+---
+
+### [P8 – Inheritance and Polymorphism](set2/p8-inheritance/)
+
+A program that demonstrates inheritance and polymorphism using a Person parent class and Student and Teacher child classes.
+
+**How to Run:**
+
+```bash
+python set2/p8-inheritance/p8_inheritance.py
+```
+
+**Screenshot:**
+
+![P8 Inheritance and Polymorphism Output](set2/p8-inheritance/screenshots/P8_Inheritance_Polymorphism_Output.jpg)
+
+---
